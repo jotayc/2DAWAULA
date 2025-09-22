@@ -5,5 +5,6 @@
     </head>
     <body>
         <?php echo '<p>Hola mundo</p>'; ?>
+        <?php echo '<p>Adios mundo</p>'; ?>
     </body>
 </html>
